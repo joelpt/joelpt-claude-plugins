@@ -18,6 +18,7 @@ This repo holds only `marketplace.json` — every plugin lives in its own privat
 | `commit-commands` | [`joelpt/claude-plugin-commit-commands`](https://github.com/joelpt/claude-plugin-commit-commands) |
 | `jack` | [`joelpt/jack`](https://github.com/joelpt/jack) (subdir `jack`) |
 | `statusline-usage-updater` | [`joelpt/claude-plugin-statusline-usage-updater`](https://github.com/joelpt/claude-plugin-statusline-usage-updater) |
+| `humanizer` | [`joelpt/claude-plugin-humanizer`](https://github.com/joelpt/claude-plugin-humanizer) |
 
 ## Install
 

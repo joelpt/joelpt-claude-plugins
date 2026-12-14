@@ -4,7 +4,7 @@
     "name": "Joel Thornton",
     "email": "joelpt@gmail.com"
   },
-  "description": "Joel's private Claude Code plugin marketplace. Index only \u2014 each plugin lives in its own joelpt/claude-plugin-<name> repo.",
+  "description": "Joel's private Claude Code plugin marketplace. Index only — each plugin lives in its own joelpt/claude-plugin-<name> repo.",
   "plugins": [
     {
       "name": "search-rag",
@@ -44,7 +44,7 @@
         "source": "github",
         "repo": "joelpt/claude-plugin-the-plan"
       },
-      "description": "Long-horizon plan-developing infrastructure with local web UI. Claude tends, refines, and queues proposals \u2014 but does not act without approval."
+      "description": "Long-horizon plan-developing infrastructure with local web UI. Claude tends, refines, and queues proposals — but does not act without approval."
     },
     {
       "name": "tip-of-the-day",
@@ -92,7 +92,7 @@
         "source": "github",
         "repo": "joelpt/claude-plugin-yolo"
       },
-      "description": "Autonomous work mode \u2014 /yolo works all pending items (GitHub issues, TODO.md, PLAN.md) sequentially without pausing for decisions, committing as it goes. Tracks tasks in ~/.claude/yolo-progress.json with a live statusline Y:c/r indicator. Self-gating Stop hook, durable task history, and opt-in worktree janitor."
+      "description": "Autonomous work mode — /yolo works all pending items (GitHub issues, TODO.md, PLAN.md) sequentially without pausing for decisions, committing as it goes. Tracks tasks in ~/.claude/yolo-progress.json with a live statusline Y:c/r indicator. Self-gating Stop hook, durable task history, and opt-in worktree janitor."
     },
     {
       "name": "worktree-warden",
@@ -100,7 +100,7 @@
         "source": "github",
         "repo": "joelpt/claude-plugin-worktree-warden"
       },
-      "description": "Enforces worktree-first editing via a PreToolUse gate that blocks main-checkout edits (with a deliberate, time-boxed, per-repo/global opt-out exception), blocks destruction of any dirty or un-landed worktree/branch (raw git worktree remove, rm -rf, git branch -D, ExitWorktree remove) while still offering an engine-mediated, path-gated, recoverable abandon path for work that must not land, serializes concurrent merges/main-edits and /bumpall and blocks two separate sessions from editing one shared worktree via a cooperative per-worktree advisory lock (stale-lease reclaim + one-step force-unlock), captures uncommitted WIP to recoverable bundles and detects externally-removed worktrees across sessions, audits every land/teardown/undo, surfaces a repo's git worktrees and active/stale locks at session start (configurable), and lands chosen ones into the default branch by deterministic rebase + fast-forward with confidence-gated conflict handling and exact-state rollback. Repo-scoped \u2014 never looks cross-repo."
+      "description": "Enforces worktree-first editing via a PreToolUse gate that blocks main-checkout edits (with a deliberate, time-boxed, per-repo/global opt-out exception), blocks destruction of any dirty or un-landed worktree/branch (raw git worktree remove, rm -rf, git branch -D, ExitWorktree remove) while still offering an engine-mediated, path-gated, recoverable abandon path for work that must not land, serializes concurrent merges/main-edits and /bumpall and blocks two separate sessions from editing one shared worktree via a cooperative per-worktree advisory lock (stale-lease reclaim + one-step force-unlock), captures uncommitted WIP to recoverable bundles and detects externally-removed worktrees across sessions, audits every land/teardown/undo, surfaces a repo's git worktrees and active/stale locks at session start (configurable), and lands chosen ones into the default branch by deterministic rebase + fast-forward with confidence-gated conflict handling and exact-state rollback. Repo-scoped — never looks cross-repo."
     },
     {
       "name": "semgrep-shared",
@@ -109,6 +109,14 @@
         "repo": "joelpt/claude-plugin-semgrep-shared"
       },
       "description": "Shares one semgrep MCP HTTP daemon across every Claude Code session (auto-spawned on SessionStart, reaped when the last claude exits), replacing the per-session stdio MCP that loads semgrep-core-pro (~1.9 GB) N times. Requires a one-time semgrep.dev OAuth login."
+    },
+    {
+      "name": "humanizer",
+      "source": {
+        "source": "github",
+        "repo": "joelpt/claude-plugin-humanizer"
+      },
+      "description": "Humanizer writing skill: rewrites AI-sounding text so it reads like the writer without changing what it says. Use for a final pass on emails, docs, decks and any writing meant for outside readers. Thin wrapper over blader/humanizer v5.0.0 (MIT)."
     }
   ]
 }
